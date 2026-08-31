@@ -1,0 +1,18 @@
+.{
+    .name = .spice_pn532,
+    .version = "0.0.0",
+    .fingerprint = 0x4ccb3a75a43d541f,
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .libnfc = .{
+            .url = "https://github.com/nfc-tools/libnfc/archive/3379466e33f631b2e68559a493005b8f6133d039.tar.gz",
+            .hash = "N-V-__8AALwyEwBIvhWqRQ-VVKY2RW5ToFKqMOPwa9wwvt6J",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE.txt",
+    },
+}
